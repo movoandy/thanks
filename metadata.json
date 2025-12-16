@@ -1,0 +1,5 @@
+{
+  "name": "Mosaic 3D Text",
+  "description": "Generates 3D text formed by a mosaic of uploaded user photos using Three.js instancing.",
+  "requestFramePermissions": []
+}
